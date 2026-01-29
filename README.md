@@ -1,8 +1,3 @@
-Below is a **production-quality `README.md`** you can **copy-paste directly into your Git repository**.
-It is **interview-ready**, explains **each pipeline stage**, **why it exists**, and **what risk it mitigates**.
-
----
-
 # 🚀 DevSecOps CI/CD Pipeline on Azure DevOps
 
 This repository demonstrates a **job-ready DevSecOps pipeline** implemented using **Azure DevOps**, following **shift-left security** and **fail-fast principles**.
@@ -232,7 +227,7 @@ This pipeline mirrors **real enterprise DevSecOps practices**, not a toy example
 * Failures are intentional and meaningful
 
 ---
-Yes — **you can use almost the same DevSecOps tools for Node.js**, with a few **language-specific swaps**.
+Yes — **We can use almost the same DevSecOps tools for Node.js**, with a few **language-specific swaps**.
 This is exactly how **real multi-language pipelines** are designed.
 
 ---
